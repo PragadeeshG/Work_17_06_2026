@@ -1,0 +1,15 @@
+create table if not exists recurring_upstream_mybatis_exception(
+exception_type varchar(255) not null,
+source_application varchar(255) null,
+sub_status char null,
+app_code Integer null,
+parent_type varchar(255) null,
+debug_mode varchar(255) null,
+offline_mode Integer null,
+fix_version varchar(255) null,
+affect_version varchar(255) null,
+max_version Integer null,
+mail_to varchar(255) null,
+mail_cc varchar(255) null,
+mail_bcc varchar(255) null,
+constraint recurring_upstream_mybatis_exception_pk primary key(exception_type));
